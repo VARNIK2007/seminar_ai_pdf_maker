@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Seminar Report Generator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- decorative web corner (pure CSS/SVG, no copyrighted artwork) -->
+  <svg class="web-corner" viewBox="0 0 300 300" aria-hidden="true">
+    <g stroke="rgba(255,255,255,0.14)" fill="none" stroke-width="1.5">
+      <path d="M0,0 L300,300"/>
+      <path d="M0,60 L240,300"/>
+      <path d="M0,130 L170,300"/>
+      <path d="M0,200 L100,300"/>
+      <path d="M60,0 L300,240"/>
+      <path d="M130,0 L300,170"/>
+      <path d="M200,0 L300,100"/>
+      <path d="M0,0 Q150,40 300,0" />
+      <path d="M0,60 Q150,110 280,60" />
+      <path d="M0,130 Q140,175 240,130" />
+      <path d="M0,200 Q110,235 190,200" />
+      <path d="M60,0 Q100,150 60,280" />
+      <path d="M130,0 Q165,140 130,300" />
+      <path d="M200,0 Q225,120 200,300" />
+    </g>
+  </svg>
+
+  <div class="halftone-strip top"></div>
+
+  <div class="wrap">
+
+    <header class="hero">
+      <div class="hero-burst">
+        <p class="eyebrow">// MISSION CONTROL</p>
+        <h1 class="title"><span class="t-red">AI SEMINAR</span><br><span class="t-blue">REPORT GENERATOR</span></h1>
+        <p class="tagline">Suit up. Fill the file. Swing straight to a finished report.</p>
+      </div>
+    </header>
+
+    <form id="reportForm" novalidate>
+
+      <section class="panel" data-panel="01">
+        <div class="panel-tab">CHAPTER 01</div>
+        <h2>Student Details</h2>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" placeholder="e.g. Arjun Rao" required>
+          </div>
+          <div class="form-group">
+            <label for="rollNumber">Roll Number</label>
+            <input type="text" id="rollNumber" placeholder="e.g. 21A91A0512" required>
+          </div>
+          <div class="form-group">
+            <label for="branch">Branch</label>
+            <input type="text" id="branch" placeholder="e.g. Computer Science" required>
+          </div>
+          <div class="form-group">
+            <label for="semester">Semester</label>
+            <input type="text" id="semester" placeholder="e.g. VII" required>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" data-panel="02">
+        <div class="panel-tab">CHAPTER 02</div>
+        <h2>Report Details</h2>
+        <div class="form-group">
+          <label for="topic">Seminar Topic</label>
+          <input type="text" id="topic" placeholder="e.g. Artificial Intelligence in Healthcare" required>
+        </div>
+        <div class="form-group">
+          <label for="academicYear">Academic Year</label>
+          <input type="text" id="academicYear" placeholder="e.g. 2025 - 2026" required>
+        </div>
+      </section>
+
+      <section class="panel" data-panel="03">
+        <div class="panel-tab">CHAPTER 03</div>
+        <h2>Faculty Details</h2>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="supervisorName">Supervisor / Counselor Name</label>
+            <input type="text" id="supervisorName" placeholder="e.g. Dr. K. Priya" required>
+          </div>
+          <div class="form-group">
+            <label for="supervisorDesignation">Supervisor Designation</label>
+            <input type="text" id="supervisorDesignation" placeholder="e.g. Associate Professor" required>
+          </div>
+          <div class="form-group">
+            <label for="coordinatorName">Coordinator Name</label>
+            <input type="text" id="coordinatorName" placeholder="e.g. Mr. S. Naveen" required>
+          </div>
+          <div class="form-group">
+            <label for="coordinatorDesignation">Coordinator Designation</label>
+            <input type="text" id="coordinatorDesignation" placeholder="e.g. Assistant Professor" required>
+          </div>
+          <div class="form-group">
+            <label for="hodName">HOD Name</label>
+            <input type="text" id="hodName" placeholder="e.g. Dr. R. Mahesh" required>
+          </div>
+          <div class="form-group">
+            <label for="hodDesignation">HOD Designation</label>
+            <input type="text" id="hodDesignation" placeholder="e.g. Professor & HOD" required>
+          </div>
+        </div>
+      </section>
+
+      <button type="submit" class="generate-btn">
+        <span class="btn-text">GENERATE REPORT</span>
+        <span class="btn-pow">POW!</span>
+      </button>
+
+      <div class="success" id="successMessage">
+        ✅ Form captured — data logged to console. Web-slinging to the AI in Step 3.
+      </div>
+
+    </form>
+
+  </div>
+
+  <div class="halftone-strip bottom"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
