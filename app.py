@@ -7,10 +7,14 @@ app = Flask(__name__)
 # Get Gemini API key from Render Environment Variables
 api_key = os.environ.get("GEMINI_API_KEY")
 
+print("GEMINI API KEY PRESENT:", bool(api_key))
+
 if not api_key:
-    print("WARNING: GEMINI_API_KEY is not set!")
+    raise RuntimeError("GEMINI_API_KEY is missing from Render Environment Variables")
 
 client = genai.Client(api_key=api_key)
+
+
 
 
 @app.route("/")
